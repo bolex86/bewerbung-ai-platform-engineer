@@ -1,0 +1,20 @@
+{
+  "$schema": "./project-state.schema.md",
+  "projekt": "",
+  "projektOrdner": "projects/ORDER-XXX-<slug>",
+  "abteilungsOrdner": "projects/ORDER-XXX-<slug>/Marketing",
+  "workflow": "marketing-factory",
+  "phase": "init",
+  "modus": "standalone",
+  "marktRecherche": true,
+  "strategieGateNötig": true,
+  "benötigteSpezialisten": ["copywriter", "gtm-planner", "preview-builder"],
+  "gestaltungsRunden": { "strategie": 0 },
+  "abgeschlosseneAgenten": [],
+  "laufendeAgenten": [],
+  "retries": 0,
+  "tests": { "status": "unbekannt", "befehl": null, "exitCodes": { "schema": null, "slot": null, "laenge": null }, "exitCode": null, "laufNr": 0, "log": null },
+  "gates": { "strategie": "ausstehend" },
+  "wartetAuf": null,
+  "eskalationen": []
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "./platform-constraints.schema.md",
+  "_hinweis": "Die autoritative Kanal-Registry. content-creator und content-auditor lesen NUR diese Datei — kein Kanal ist im Agenten fest verdrahtet. Neuer Kanal (Instagram/TikTok/Threads/…) = neue Zeile hier, keine Agenten-Änderung. Siehe rules/kanaele-sind-daten.md.",
+  "kanaele": {
+    "linkedin": {
+      "maxZeichen": 3000,
+      "maxHashtags": 5,
+      "mentionFormat": "@Name",
+      "assetTyp": "text",
+      "zählmodus": "utf16",
+      "tonHinweis": "professionell, substanzorientiert, erster Satz als Hook (vor dem 'mehr'-Fold); 1–3 Hashtags wirken am besten"
+    },
+    "x": {
+      "maxZeichen": 280,
+      "maxHashtags": 2,
+      "mentionFormat": "@handle",
+      "assetTyp": "text",
+      "zählmodus": "x-weighted",
+      "tonHinweis": "pointiert, ein Gedanke pro Post, Hook in Zeile 1; URLs zählen als 23 Zeichen; sparsame Hashtags"
+    }
+  }
+}

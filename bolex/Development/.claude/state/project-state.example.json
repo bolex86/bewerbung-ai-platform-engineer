@@ -1,0 +1,47 @@
+{
+  "projekt": "beispiel-app",
+  "workflow": "software-factory",
+  "phase": "implementierung",
+  "techStack": { "sprache": "TypeScript", "framework": "Next.js", "db": "PostgreSQL" },
+  "epics": ["authentication", "users"],
+  "tasks": [
+    {
+      "id": "AUTH-001",
+      "titel": "Login-Endpoint",
+      "status": "code-fertig",
+      "verantwortlicherAgent": "backend",
+      "betroffenerBereich": "backend",
+      "abhaengigkeiten": [],
+      "retries": 0,
+      "definitionOfDone": "Endpoint implementiert, Unit- + Integrationstests grün",
+      "handoff": null
+    },
+    {
+      "id": "AUTH-002",
+      "titel": "Login-Formular",
+      "status": "in-arbeit",
+      "verantwortlicherAgent": "frontend",
+      "betroffenerBereich": "frontend",
+      "abhaengigkeiten": ["AUTH-001"],
+      "retries": 0,
+      "definitionOfDone": "Formular nutzt DesignSystem-Komponenten, E2E grün",
+      "handoff": null
+    }
+  ],
+  "abgeschlosseneAgenten": ["product-manager", "architect", "planner"],
+  "laufendeAgenten": ["backend", "frontend"],
+  "journalOrdner": "projects/ORDER-000-beispiel/Development/state/journal",
+  "segmente": [
+    {
+      "id": "AUTH-001",
+      "status": "abgeschlossen",
+      "agent": "backend",
+      "journal": "state/journal/AUTH-001.md",
+      "verifikation": "verification/lauf-1.log"
+    }
+  ],
+  "build": { "status": "unbekannt", "befehl": "npm run build", "letzterLauf": null },
+  "tests": { "status": "unbekannt", "befehl": "npm test", "bestanden": 0, "fehlgeschlagen": 0 },
+  "gates": { "produktvision": "freigegeben", "architektur": "freigegeben", "release": "ausstehend" },
+  "eskalationen": []
+}

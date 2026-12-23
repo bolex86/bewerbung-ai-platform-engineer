@@ -1,0 +1,19 @@
+{
+  "$schema": "./project-state.schema.md",
+  "projekt": "",
+  "projektOrdner": "projects/ORDER-XXX-<slug>",
+  "abteilungsOrdner": "projects/ORDER-XXX-<slug>/DesignSystem",
+  "workflow": "design-factory",
+  "phase": "init",
+  "modus": "standalone",
+  "richtungsGateNötig": true,
+  "bildgenerierungNötig": false,
+  "benötigteSpezialisten": ["brand-designer", "mockup-designer", "system-builder"],
+  "gestaltungsRunden": { "richtung": 0, "freigabe": 0 },
+  "assets": { "logo": null, "palette": null, "typo": null },
+  "abgeschlosseneAgenten": [],
+  "laufendeAgenten": [],
+  "gates": { "richtung": "ausstehend", "freigabe": "ausstehend" },
+  "wartetAuf": null,
+  "eskalationen": []
+}

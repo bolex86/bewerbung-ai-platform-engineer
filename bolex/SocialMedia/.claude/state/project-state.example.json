@@ -1,0 +1,21 @@
+{
+  "$schema": "./project-state.schema.md",
+  "projekt": "",
+  "projektOrdner": "projects/ORDER-XXX-<slug>",
+  "abteilungsOrdner": "projects/ORDER-XXX-<slug>/SocialMedia",
+  "workflow": "social-factory",
+  "phase": "init",
+  "modus": "standalone",
+  "trendRecherche": true,
+  "ideenGateNötig": true,
+  "benötigteKanäle": ["linkedin", "x"],
+  "benötigteSpezialisten": ["documentation", "librarian"],
+  "gestaltungsRunden": { "ideen": 0 },
+  "abgeschlosseneAgenten": [],
+  "laufendeAgenten": [],
+  "retries": 0,
+  "tests": { "status": "unbekannt", "befehl": null, "exitCodes": { "schema": null, "kanal": null, "constraint": null, "ideenRef": null }, "exitCode": null, "laufNr": 0, "log": null },
+  "gates": { "ideen": "ausstehend" },
+  "wartetAuf": null,
+  "eskalationen": []
+}
